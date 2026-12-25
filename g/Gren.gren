@@ -1,0 +1,13 @@
+module Main exposing (main)
+
+import Node
+import Stream.Log
+
+
+main : Node.SimpleProgram {}
+main =
+    Node.defineSimpleProgram
+        (\env ->
+            Stream.Log.line env.stdout "Hello World"
+                |> Node.endSimpleProgram
+        )
